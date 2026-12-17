@@ -1,0 +1,14 @@
+{
+  "id": "foodzey",
+  "name": "Foodzey Fresh Dining (Standardized)",
+  "description": "Clean modern restaurant & delivery theme \u2014 standardized with live POS catalog and multi-gateway checkout.",
+  "styleTag": "Modern Casual & Delivery",
+  "previewGradient": "linear-gradient(135deg, #15803d 0%, #ea580c 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#ea580c",
+    "accentColor": "#16a34a"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}
