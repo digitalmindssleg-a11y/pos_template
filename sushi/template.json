@@ -1,0 +1,15 @@
+{
+  "id": "sushi",
+  "name": "Kyoto Sushi & Omakase Bar (Standardized)",
+  "description": "Minimalist sumi-ink & vermilion Japanese sushi bar storefront synced with POS.",
+  "styleTag": "Sushi & Japanese",
+  "previewGradient": "linear-gradient(135deg, #18181b 0%, #e11d48 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#e11d48",
+    "accentColor": "#f43f5e",
+    "heroTagline": "FRESH SASHIMI, ROLLS & OMAKASE"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

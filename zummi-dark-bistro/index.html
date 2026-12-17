@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Ordering — Restaurant Storefront</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0b0d10; color: #f8fafc; font-family: var(--pos-font, 'Plus Jakarta Sans', sans-serif); }
+    header { position: sticky; top: 0; z-index: 50; background: rgba(11,13,16,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .brand { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--pos-primary); }
+    .hero { position: relative; min-height: 420px; display: grid; place-items: center; text-align: center; padding: 64px 20px; background-size: cover; background-position: center; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,13,16,0.65), #0b0d10); }
+    .hero-inner { position: relative; z-index: 1; max-width: 720px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 800; margin: 0 0 16px; line-height: 1.1; }
+    .hero p { font-size: 18px; color: #cbd5e1; margin: 0 0 28px; }
+    .cta-btn { display: inline-block; background: var(--pos-primary); color: #fff; text-decoration: none; padding: 14px 30px; border-radius: 999px; font-weight: 700; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 48px 20px; }
+    .section-title { text-align: center; font-size: 30px; font-weight: 800; margin-bottom: 8px; }
+    .about-band { background: #12161c; border-top: 1px solid rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.06); padding: 56px 20px; text-align: center; }
+    footer { background: #07090b; padding: 40px 20px; text-align: center; color: #94a3b8; font-size: 14px; border-top: 1px solid rgba(255,255,255,0.06); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="dot"></span><span data-pos-bind="heroTitle">Roast &amp; Hearth</span></div>
+    <a href="#menu" class="cta-btn" style="padding: 9px 20px; font-size: 14px;">Order Online</a>
+  </header>
+
+  <section class="hero" data-pos-section="hero" data-pos-bind="heroBanner">
+    <div class="hero-inner">
+      <h1 data-pos-bind="heroTitle">Crafted Fresh. Delivered Hot.</h1>
+      <p data-pos-bind="heroSubtitle">Order directly from our kitchen &amp; roastery — synced live with our POS.</p>
+      <a href="#menu" class="cta-btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <main id="menu" class="container">
+    <h2 class="section-title">Live POS Menu</h2>
+    <div data-pos-slot="menu"></div>
+  </main>
+
+  <section class="about-band" data-pos-section="about">
+    <div style="max-width: 680px; margin: 0 auto;">
+      <h2 style="margin-top:0;">Our Kitchen Philosophy</h2>
+      <p data-pos-bind="aboutText" style="color:#cbd5e1;line-height:1.7;"></p>
+    </div>
+  </section>
+
+  <footer data-pos-section="footer">
+    <div><strong data-pos-bind="heroTitle">Restaurant</strong> &bull; <span data-pos-bind="contactAddress"></span> &bull; <span data-pos-bind="contactPhone"></span></div>
+  </footer>
+</body>
+</html>

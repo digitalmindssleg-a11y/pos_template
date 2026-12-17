@@ -1,0 +1,15 @@
+{
+  "id": "steak-house",
+  "name": "Prime Cut Steakhouse & Smokehouse (Standardized)",
+  "description": "Charcoal & ember steakhouse storefront built for cuts, doneness & sides.",
+  "styleTag": "Steakhouse & Smokehouse",
+  "previewGradient": "linear-gradient(135deg, #1c1917 0%, #991b1b 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#b91c1c",
+    "accentColor": "#d97706",
+    "heroTagline": "DRY-AGED PRIME STEAKS & GRILL"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

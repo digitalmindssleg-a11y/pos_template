@@ -1,0 +1,15 @@
+{
+  "id": "seafood",
+  "name": "Coastal Catch Seafood & Grill (Standardized)",
+  "description": "Deep Mediterranean navy & seafoam seafood restaurant theme with live POS ordering.",
+  "styleTag": "Seafood & Coastal Grill",
+  "previewGradient": "linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#0284c7",
+    "accentColor": "#0ea5e9",
+    "heroTagline": "FRESH DAILY COASTAL CATCH"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

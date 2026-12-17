@@ -1,0 +1,15 @@
+{
+  "id": "pizza",
+  "name": "Wood-Fired Neapolitan Pizzeria (Standardized)",
+  "description": "Rustic tomato-red & basil pizzeria storefront with size & topping modifiers.",
+  "styleTag": "Pizzeria & Trattoria",
+  "previewGradient": "linear-gradient(135deg, #991b1b 0%, #15803d 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#dc2626",
+    "accentColor": "#16a34a",
+    "heroTagline": "WOOD-FIRED NEAPOLITAN PIZZA"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

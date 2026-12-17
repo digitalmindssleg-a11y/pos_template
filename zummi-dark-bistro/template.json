@@ -1,0 +1,14 @@
+{
+  "id": "zummi-dark-bistro",
+  "name": "Zummi Dark Bistro & Grill",
+  "description": "High-contrast obsidian & warm ember restaurant storefront inspired by Zummi.",
+  "styleTag": "Fine Dining & Grill",
+  "previewGradient": "linear-gradient(135deg, #18181b 0%, #d94e28 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#d94e28",
+    "accentColor": "#f59e0b"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}
