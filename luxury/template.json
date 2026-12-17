@@ -1,0 +1,15 @@
+{
+  "id": "luxury",
+  "name": "Royal Gastronomy Luxury Dining (Standardized)",
+  "description": "Obsidian & champagne gold Michelin-inspired menu & online ordering experience.",
+  "styleTag": "Luxury Gastronomy",
+  "previewGradient": "linear-gradient(135deg, #09090b 0%, #ca8a04 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#ca8a04",
+    "accentColor": "#eab308",
+    "heroTagline": "CURATED GASTRONOMY & TASTING"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

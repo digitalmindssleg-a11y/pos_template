@@ -1,0 +1,14 @@
+{
+  "id": "heritaste",
+  "name": "Heritaste Fine Dining (Standardized)",
+  "description": "Classic gold-and-charcoal fine dining layout \u2014 standardized for live POS menu ordering & checkout.",
+  "styleTag": "Classic Fine Dining",
+  "previewGradient": "linear-gradient(135deg, #1c1917 0%, #b45309 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#b45309",
+    "accentColor": "#d97706"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

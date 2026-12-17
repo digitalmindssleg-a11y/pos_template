@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heritaste Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #12100e;
+      color: #fafaf9;
+      font-family: var(--pos-font, 'Plus Jakarta Sans', 'Cairo', sans-serif);
+    }
+    .topbar {
+      background: #1c1917;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding: 8px 24px;
+      font-size: 12.5px;
+      color: #a8a29e;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: #12100eee;
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; }
+    .brand-logo { height: 38px; width: auto; border-radius: 8px; object-fit: contain; }
+    nav.main-links { display: flex; gap: 22px; align-items: center; }
+    nav.main-links a { color: #fafaf9; text-decoration: none; font-weight: 700; font-size: 14px; opacity: 0.88; }
+    nav.main-links a:hover { color: var(--pos-primary); opacity: 1; }
+    .btn-accent {
+      background: var(--pos-primary);
+      color: #fff;
+      border: 0;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-sec {
+      position: relative;
+      min-height: 450px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 72px 20px;
+      background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero-sec::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(9,13,22,0.68), rgba(9,13,22,0.84));
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 760px; color: #fff; }
+    .tagline-pill {
+      display: inline-block;
+      background: var(--pos-primary);
+      color: #fff;
+      padding: 5px 15px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+    .hero-content h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 800; margin: 0 0 14px; line-height: 1.12; }
+    .hero-content p { font-size: 17px; color: #e2e8f0; margin: 0 0 26px; line-height: 1.6; }
+    .stamp-badge {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 6px 14px;
+      border: 1px dashed rgba(255,255,255,0.45);
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #fde68a;
+    }
+    .container { max-width: 1240px; margin: 0 auto; padding: 64px 20px; }
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 36px;
+      align-items: center;
+      background: #1c1917;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px;
+      padding: 36px;
+    }
+    .about-grid img { width: 100%; height: 320px; object-fit: cover; border-radius: 16px; }
+    footer {
+      background: #1c1917;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 44px 20px;
+      text-align: center;
+      color: #a8a29e;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div><span data-pos-bind="contactEmail">orders@roastandhearth.com</span> &nbsp;&bull;&nbsp; <span data-pos-bind="contactPhone">+20 100 555 0199</span></div>
+    <div data-pos-bind="openingHours">Opening Hour: Daily - 9:00 AM to 11:30 PM</div>
+  </div>
+
+  <header>
+    <div class="brand-wrap">
+      <img class="brand-logo" data-pos-bind="brandLogo" src="assets/images/logo.png" alt="Logo" />
+      <span data-pos-bind="heroTitle">Heritaste Fine Dining</span>
+    </div>
+    <nav class="main-links">
+      <a href="#top">Home</a>
+      <a href="#pos-products-section">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="btn-accent" onclick="window.__openPosCart && window.__openPosCart()">🛒 Cart</button>
+    </nav>
+  </header>
+
+  <section id="top" class="hero-sec" data-pos-section="hero" data-pos-bind="heroBanner">
+    <div class="hero-content">
+      <div class="tagline-pill" data-pos-bind="heroTagline">CLASSIC CULINARY HERITAGE</div>
+      <h1 data-pos-bind="heroTitle">Heritaste Fine Dining</h1>
+      <p data-pos-bind="heroSubtitle">Order directly from our kitchen — synced live with our POS.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="#pos-products-section" class="btn-accent">Order Online Now</a>
+        <button type="button" class="btn-accent" style="background:rgba(255,255,255,0.16);backdrop-filter:blur(6px);" onclick="window.__openPosCart && window.__openPosCart()">View Cart &amp; Checkout</button>
+      </div>
+      <div><span class="stamp-badge" data-pos-bind="badgeText">ORDER YOUR FAVORITE</span></div>
+    </div>
+  </section>
+
+  <main id="pos-products-section" class="container">
+    <div style="text-align:center;margin-bottom:32px;">
+      <span class="tagline-pill">LIVE POS MENU</span>
+      <h2 style="font-size:34px;font-weight:800;margin:0 0 8px;">Explore Our Menu</h2>
+      <p style="color:#a8a29e;margin:0;">Select sizes, customize modifiers, and pay securely online.</p>
+    </div>
+    <div data-pos-slot="menu"></div>
+  </main>
+
+  <section id="about" class="container" data-pos-section="about" style="padding-top:0;">
+    <div class="about-grid">
+      <img data-pos-bind="aboutImage" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="About Our Kitchen" />
+      <div>
+        <span class="tagline-pill">OUR STORY</span>
+        <h2 data-pos-bind="aboutTitle" style="font-size:30px;font-weight:800;margin:0 0 14px;">Our Kitchen Philosophy</h2>
+        <p data-pos-bind="aboutText" style="color:#a8a29e;line-height:1.75;font-size:15.5px;margin:0 0 20px;">Every dish and cup is prepared to order using locally sourced ingredients and single-estate beans.</p>
+        <div style="font-size:14px;font-weight:700;">📍 <span data-pos-bind="contactAddress">90th Street, Fifth Settlement, New Cairo</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" data-pos-section="footer">
+    <div style="font-weight:800;font-size:18px;color:#fafaf9;margin-bottom:8px;" data-pos-bind="heroTitle">Heritaste Fine Dining</div>
+    <div><span data-pos-bind="contactAddress"></span> &bull; <span data-pos-bind="contactPhone"></span> &bull; <span data-pos-bind="contactEmail"></span></div>
+  </footer>
+</body>
+</html>
