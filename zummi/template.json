@@ -1,0 +1,14 @@
+{
+  "id": "zummi",
+  "name": "Zummi Bistro & Grill (Standardized)",
+  "description": "Dark luxury restaurant & grill storefront \u2014 standardized for live POS products, modifiers, and cart checkout.",
+  "styleTag": "Dark Bistro & Grill",
+  "previewGradient": "linear-gradient(135deg, #121212 0%, #d94e28 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#d94e28",
+    "accentColor": "#f59e0b"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}
