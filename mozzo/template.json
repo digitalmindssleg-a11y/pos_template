@@ -1,0 +1,14 @@
+{
+  "id": "mozzo",
+  "name": "Mozzo Food Delivery & Cafe (Standardized)",
+  "description": "Delivery-first marketplace style storefront \u2014 standardized with live POS products, add-ons, and cart.",
+  "styleTag": "Delivery & Multi-Category",
+  "previewGradient": "linear-gradient(135deg, #e11d48 0%, #fb923c 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#e11d48",
+    "accentColor": "#fb923c"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}
