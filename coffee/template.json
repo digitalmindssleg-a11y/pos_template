@@ -1,0 +1,15 @@
+{
+  "id": "coffee",
+  "name": "Specialty Coffee & Roastery House (Standardized)",
+  "description": "Warm espresso & cream specialty coffeehouse layout with drink sizes & milk modifiers.",
+  "styleTag": "Coffee & Roastery",
+  "previewGradient": "linear-gradient(135deg, #291d18 0%, #b45309 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#b45309",
+    "accentColor": "#78350f",
+    "heroTagline": "SINGLE-ORIGIN SPECIALTY COFFEE"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

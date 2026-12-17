@@ -1,0 +1,14 @@
+{
+  "id": "express-street-food",
+  "name": "Express Street Food & Fast Casual",
+  "description": "High-conversion mobile-first ordering layout built for burgers, pizza, and fast delivery.",
+  "styleTag": "Fast Casual & Delivery",
+  "previewGradient": "linear-gradient(135deg, #dc2626 0%, #facc15 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#dc2626",
+    "accentColor": "#facc15"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Express Ordering</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #ffffff; color: #0f172a; font-family: var(--pos-font, 'Plus Jakarta Sans', sans-serif); }
+    .top-strip { background: var(--pos-primary); color: #fff; text-align: center; padding: 8px; font-size: 13px; font-weight: 700; }
+    .hero-box { background: #fef2f2; padding: 44px 20px; text-align: center; border-bottom: 2px solid #fee2e2; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 36px 20px; }
+    footer { background: #0f172a; color: #94a3b8; padding: 32px 20px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="top-strip">⚡ Direct Kitchen Ordering &bull; Fast Delivery &amp; Pickup</div>
+  <section class="hero-box" data-pos-section="hero">
+    <h1 style="font-size:38px;font-weight:800;margin:0 0 10px;" data-pos-bind="heroTitle">Hot &amp; Fast To Your Door</h1>
+    <p style="font-size:16px;color:#475569;max-width:600px;margin:0 auto;" data-pos-bind="heroSubtitle"></p>
+  </section>
+  <main class="container">
+    <div data-pos-slot="menu"></div>
+  </main>
+  
+  <section id="about" data-pos-section="about" style="max-width:1140px;margin:0 auto 48px;padding:32px 24px;border-radius:16px;border:1px solid rgba(148,163,184,0.2);">
+    <h2 data-pos-bind="aboutTitle" style="margin-top:0;">Our Kitchen Story</h2>
+    <p data-pos-bind="aboutText" style="opacity:0.82;line-height:1.65;margin-bottom:0;">Prepared fresh to order and synced live with our POS.</p>
+  </section>
+
+<footer data-pos-section="footer">
+    <strong style="color:#fff;" data-pos-bind="heroTitle"></strong> &bull; <span data-pos-bind="contactPhone"></span>
+  </footer>
+</body>
+</html>

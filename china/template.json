@@ -1,0 +1,15 @@
+{
+  "id": "china",
+  "name": "Golden Dragon Chinese & Asian (Standardized)",
+  "description": "Imperial crimson & lacquer dark Asian restaurant theme with live POS catalog & checkout.",
+  "styleTag": "Chinese & Asian Kitchen",
+  "previewGradient": "linear-gradient(135deg, #450a0a 0%, #dc2626 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#dc2626",
+    "accentColor": "#f59e0b",
+    "heroTagline": "AUTHENTIC WOK & DIM SUM"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

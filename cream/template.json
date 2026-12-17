@@ -1,0 +1,15 @@
+{
+  "id": "cream",
+  "name": "Gelato & Ice Cream Parlor (Standardized)",
+  "description": "Playful pastel berry & vanilla cream parlor storefront with live POS ordering.",
+  "styleTag": "Gelato & Ice Cream",
+  "previewGradient": "linear-gradient(135deg, #db2777 0%, #f472b6 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#db2777",
+    "accentColor": "#f59e0b",
+    "heroTagline": "ARTISAN GELATO & SORBETS"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

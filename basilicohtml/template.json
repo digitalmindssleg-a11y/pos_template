@@ -1,0 +1,15 @@
+{
+  "id": "basilicohtml",
+  "name": "Basilico Classic Fine Dining (Standardized)",
+  "description": "Signature dark-emerald & gold fine dining storefront with standardized POS menu & checkout.",
+  "styleTag": "Signature Fine Dining",
+  "previewGradient": "linear-gradient(135deg, #06281e 0%, #c59d5f 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#c59d5f",
+    "accentColor": "#0f3d2e",
+    "heroTagline": "FINE DINING & CULINARY CRAFT"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

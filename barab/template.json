@@ -1,0 +1,14 @@
+{
+  "id": "barab",
+  "name": "Barab Burger & Fast Casual (Standardized)",
+  "description": "Bold high-energy burger & fast-food theme \u2014 standardized with live POS menu, sizes, and instant checkout.",
+  "styleTag": "Burgers & Fast Casual",
+  "previewGradient": "linear-gradient(135deg, #b91c1c 0%, #f59e0b 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#dc2626",
+    "accentColor": "#f59e0b"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

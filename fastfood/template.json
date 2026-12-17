@@ -1,0 +1,15 @@
+{
+  "id": "fastfood",
+  "name": "Smash Burger & Fast Food Express (Standardized)",
+  "description": "High-impact red & mustard fast-casual ordering storefront for burgers, fries & combos.",
+  "styleTag": "Fast Food & Burgers",
+  "previewGradient": "linear-gradient(135deg, #dc2626 0%, #f59e0b 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#dc2626",
+    "accentColor": "#f59e0b",
+    "heroTagline": "FLAME-GRILLED BURGERS & COMBOS"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

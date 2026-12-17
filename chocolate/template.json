@@ -1,0 +1,15 @@
+{
+  "id": "chocolate",
+  "name": "Maison Chocolat & Dessert Lounge (Standardized)",
+  "description": "Velvet cocoa & caramel dessert boutique layout synced with POS modifiers & checkout.",
+  "styleTag": "Chocolatier & Desserts",
+  "previewGradient": "linear-gradient(135deg, #27130c 0%, #9a3412 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#9a3412",
+    "accentColor": "#d97706",
+    "heroTagline": "HANDCRAFTED CHOCOLATES & SWEETS"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}
