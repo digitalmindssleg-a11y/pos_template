@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artisan Cafe Storefront</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #faf7f2; color: #1c1917; font-family: var(--pos-font, 'Plus Jakarta Sans', sans-serif); }
+    nav { background: #fff; border-bottom: 1px solid #e7e5e4; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; }
+    .hero-split { max-width: 1200px; margin: 32px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; align-items: center; }
+    .hero-img { width: 100%; height: 360px; object-fit: cover; border-radius: 24px; box-shadow: 0 20px 40px rgba(28,25,23,0.12); }
+    .pill { display: inline-block; background: #fef3c7; color: #92400e; padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+    footer { background: #292524; color: #d6d3d1; padding: 36px 20px; text-align: center; margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <strong style="font-size:20px;" data-pos-bind="heroTitle">Roast &amp; Hearth</strong>
+    <span style="font-size:13px;color:#57534e;" data-pos-bind="contactPhone"></span>
+  </nav>
+
+  <section class="hero-split" data-pos-section="hero">
+    <div>
+      <span class="pill">FRESHLY ROASTED &amp; BAKED DAILY</span>
+      <h1 style="font-size:42px;margin:0 0 14px;line-height:1.15;" data-pos-bind="heroTitle">Morning Rituals, Delivered.</h1>
+      <p style="font-size:17px;color:#57534e;line-height:1.6;margin-bottom:24px;" data-pos-bind="heroSubtitle"></p>
+      <a href="#menu" style="background:var(--pos-primary);color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;font-weight:700;">Start Order</a>
+    </div>
+    <img class="hero-img" data-pos-bind="heroBanner" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80" alt="Cafe Hero" />
+  </section>
+
+  <main id="menu" class="container">
+    <div data-pos-slot="menu"></div>
+  </main>
+
+  <section class="container" data-pos-section="about" style="background:#fff;border-radius:20px;padding:36px;border:1px solid #e7e5e4;">
+    <h3 style="margin-top:0;">About Us</h3>
+    <p data-pos-bind="aboutText" style="color:#57534e;margin-bottom:0;"></p>
+  </section>
+
+  <footer data-pos-section="footer">
+    <span data-pos-bind="heroTitle"></span> &mdash; <span data-pos-bind="contactAddress"></span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "artisan-cafe-light",
+  "name": "Artisan Cafe & Bakery (Warm Light)",
+  "description": "Airy cream & espresso editorial layout ideal for cafes, bakeries, and brunch spots.",
+  "styleTag": "Cafe & Bakery",
+  "previewGradient": "linear-gradient(135deg, #f5efe6 0%, #92400e 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#92400e",
+    "accentColor": "#d97706"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}

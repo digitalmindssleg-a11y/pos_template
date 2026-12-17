@@ -1,0 +1,15 @@
+{
+  "id": "bakery",
+  "name": "Basilico Bakery & Patisserie (Standardized)",
+  "description": "Artisan French bakery & pastry storefront with warm golden tones, live POS menu & cart checkout.",
+  "styleTag": "Bakery & Patisserie",
+  "previewGradient": "linear-gradient(135deg, #451a03 0%, #d97706 100%)",
+  "entryFile": "index.html",
+  "defaultLayout": {
+    "primaryColor": "#d97706",
+    "accentColor": "#f59e0b",
+    "heroTagline": "ARTISAN BAKERY & PATISSERIE"
+  },
+  "thumbnailFile": "thumbnail.jpg",
+  "rtlReady": true
+}
